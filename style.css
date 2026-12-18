@@ -4,30 +4,70 @@
   box-sizing: border-box;
 }
 /* header */
+.rasm{
+    width: 100%;
+    padding: 5px;
+}
 a{
     text-decoration: none;
     color: white;
 }
-div{
-    display: flex;
+.maqsadimiz{
+    
+    width: 30%;
+    padding: 1%;
 }
+p {
+        padding: 5px;
+    }
 header{
     background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    background: #063b83;
+    color: white;
+    padding: 30px;
+    width: 100%;
+    height: 100%;
 }
+
 .royhatdan-otish{
-    width: 10%;
-    height: 6%;
+    width: 20%;
+    height: 12%;
     background-color: blue;
     color: white;
-    border-radius:5px ;
+    border-radius:10px;
+    border: 2px solid blue;
 }
 .About-us{
     border: white 1px solid;
-    width: 10%;
-    height: 6%;
-    margin: 2%;
+    width: 20%;
+    height: 12%;
     color: white;
-    background-color: rgba(6, 6, 250, 0.164);
+    background-color: rgba(6, 6, 250, 0.514);
+    border-radius: 10px;
+}
+.yonalishlar{
+  background: linear-gradient(180deg, #1565e6 0%, #0b4fd1 100%);
+  border-radius: 20px;
+  padding: 22px 18px;
+  box-shadow: 0 16px 36px rgba(3, 16, 48, 0.45);
+}
+h3{
+      font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 16px;
+  padding-left: 4px;
+}
+a{
+    display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(5, 22, 62, 0.72);
+  padding: 5px;
+  margin: 10px;
+  border-radius: 12px;
 
 }
 
